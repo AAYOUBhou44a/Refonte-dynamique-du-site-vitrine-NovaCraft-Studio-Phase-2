@@ -2,7 +2,7 @@
 
 include 'header.php';
 
-include $pageName;
+include $path;
 
 include 'footer.php';
 
