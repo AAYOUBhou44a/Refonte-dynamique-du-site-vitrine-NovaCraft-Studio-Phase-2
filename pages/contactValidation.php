@@ -82,11 +82,28 @@ if(count($erreurs) === 0){
 
   $done = 'Contact ajouté avec succès';
 
+<<<<<<< HEAD
 
 
 
   // $contacts = file_exists($contactsFile) ? json_decode(file_get_contents($contactsFile)) : [];
 
+=======
+  $sql = "INSERT INTO contacts (name, email, message)
+  VALUES (:name, :email, :message)
+  ";
+  $stmt = $pdo->prepare($sql);
+
+  $stmt->execute([
+    ':name' => $nom,
+    ':email' => $email,
+    ':message' => $message
+  ]);
+
+
+  // $contacts = file_exists($contactsFile) ? json_decode(file_get_contents($contactsFile)) : [];
+
+>>>>>>> dev
 
   // $contacts[] = [
   //   'nom' => $nom,
