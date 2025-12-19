@@ -1,6 +1,4 @@
-<?php 
-include __DIR__ . "/../controller/signupController.php";
-?>
+
     
     
     
