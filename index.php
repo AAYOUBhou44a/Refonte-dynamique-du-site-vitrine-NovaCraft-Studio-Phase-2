@@ -1,4 +1,5 @@
 <?php
+include "auth.php";
 
 $route = trim($_SERVER['REQUEST_URI'], '/');
 
