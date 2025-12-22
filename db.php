@@ -1,7 +1,7 @@
 <?php
 $dbname = "novacraft";
 $user = "root";
-$password = "123JKLaze";
+$password = "";
 $host = "localhost";
 
 try{
@@ -11,7 +11,7 @@ try{
     $password
 );
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-echo "Vous étez connecté au base de données";
+// echo "Vous étez connecté au base de données";
 }catch(PDOException $e){
     echo "Erreur :  " . $e->getMessage();
 }

@@ -1,17 +1,16 @@
 <?php
-include "auth.php";
+session_start();
+// include "auth.php";
 
-$route = trim($_SERVER['REQUEST_URI'], '/');
+$page = $_GET["name"];
 
-$route = str_replace('novacraft2', '', $route);
-$route = trim($route, '/');
+$page = $page === '' ? 'signin' : $page;
 
-$route = $route === '' ? 'home' : $route;
+$pagesValides = ['home', 'services', 'about', 'contact', 'signin', 'signup'];
 
-$routesValides = ['home', 'services', 'about', 'contact', 'signin', 'signup'];
+$page = in_array($page, $pagesValides) ? $page : '404';
 
-$page = in_array($route, $routesValides) ? $route : '404';
-
-$path = __DIR__ . '/pages/' . $page . '.php';
-
-require __DIR__ . '/templates/layout.php'; 
+include "templates/header.php";
+$path = "pages/$page.php";
+include $path;
+include "templates/footer.php";

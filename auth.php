@@ -1,8 +1,7 @@
 <?php
-session_start();
+// session_start();
 if(!isset($_SESSION["user_id"])){
-    header("/novacraft2/signin");
+    header("Location: /novacraft2/signin.php");
     exit();
 }
-
 ?>

@@ -1,3 +1,6 @@
+<?php include __DIR__ . "/../auth.php"; ?>
+
+
 <?php $services = include __DIR__ . "/../data/services.php"; ?>
 <section class="container mx-auto py-16">
   <h2 class="text-3xl font-bold mb-8 text-center">Nos Services</h2>

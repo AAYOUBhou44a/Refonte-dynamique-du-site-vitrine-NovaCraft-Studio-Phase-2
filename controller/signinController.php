@@ -2,7 +2,6 @@
 require_once __DIR__ . "/../db.php";
 
 
-session_start();
 $erreursSignin = [];
 if($_SERVER['REQUEST_METHOD'] === 'POST'){
 

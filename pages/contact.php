@@ -1,4 +1,7 @@
-<?php include __DIR__ . '/../controller/contactValidation.php'; ?>
+<?php include __DIR__ . "/../auth.php"; ?>
+
+
+<?php include __DIR__ . '/../controller/contactController.php'; ?>
 
 <section class="container mx-auto py-16">
   <h1 class="<?php echo $done ? 'text-green-400 font-bold p-[15px] mb-[5px] border' : ''?>" ><?php echo $done ?? '' ?></h1>
