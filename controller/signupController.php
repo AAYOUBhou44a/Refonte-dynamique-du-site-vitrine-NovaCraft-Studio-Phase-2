@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . "/../db.php";
 
 $erreursSignup = [];
 if($_SERVER['REQUEST_METHOD'] === 'POST'){
@@ -14,6 +15,14 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
     }
     if(empty($password)){
         $erreursSignup["erreurPassword"] = "Mot de passe obligatoire";
+    }
+
+    $sql = "SELECT * FROM users WHERE email = :email";
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute([":email" => $email]);
+    $emailExist = $stmt->fetch();
+    if($emailExist){
+        $erreursSignup["erreurEmail"] = "Cet email est déja utilisé";
     }
 
     if(empty($erreursSignup)){

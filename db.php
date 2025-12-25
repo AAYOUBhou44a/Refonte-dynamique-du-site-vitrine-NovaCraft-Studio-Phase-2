@@ -6,7 +6,7 @@ $host = "localhost";
 
 try{
    $pdo = new PDO(
-    "mysql:$host;dbname=$dbname;charset=utf8",
+    "mysql:host=$host;dbname=$dbname;charset=utf8",
     $user,
     $password
 );

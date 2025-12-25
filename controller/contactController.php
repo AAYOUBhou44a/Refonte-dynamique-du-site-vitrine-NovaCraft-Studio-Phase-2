@@ -80,7 +80,7 @@ if(count($erreurs) === 0){
 
 
 
-  $done = 'Contact ajouté avec succès';
+  $done = 'Message envoyé avec succès';
 
   $sql = "INSERT INTO contacts (name, email, message)
   VALUES (:name, :email, :message)
